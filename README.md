@@ -1,6 +1,6 @@
 # matachuncho-invaders
 
-**Jugar:** sin publicación web desde 2026-12-11 (se eliminó el repo `jalvarezamadogeologo/matachuncho-invaders`). Abrir `index.html` en el navegador. La copia remota prevista es `journaloffreestyle/matachuncho-invaders`, aún no creada.
+**Jugar online:** https://journaloffreestyle.github.io/matachuncho-invaders/
 
 Juego arcade tipo Space Invaders en un único `index.html` autocontenido (canvas 2D, sin dependencias).
 
